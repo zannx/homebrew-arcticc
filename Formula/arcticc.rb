@@ -1,9 +1,9 @@
 class Arcticc < Formula
   desc "Compiler and interpreter with English and Slovenian syntax"
   homepage "https://github.com/zannx/ArcticC"
-  url "https://github.com/zannx/ArcticC/releases/download/v2.2.0/ArcticC.2.2.0.nupkg"
-  version "2.2.0"
-  sha256 "7027183ddec07ad7b4c17a70578c527a3ec19528f7563d3416ce82e213dfede1"
+  url "https://github.com/zannx/ArcticC/releases/download/v2.2.1/ArcticC.2.2.1.nupkg"
+  version "2.2.1"
+  sha256 "8e5e06415a76cd2e9ae5b0b46c85259889c6969390842c2ba831db646b5ffb06"
   license "GPL-2.0-only"
 
   depends_on "unzip" => :build
